@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="DorkGenerator2" width="100%"></p>
+
 # Dork Generator - Application Android
 
 ## 📱 Description
